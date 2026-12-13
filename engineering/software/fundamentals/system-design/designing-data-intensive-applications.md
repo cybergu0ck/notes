@@ -20,6 +20,10 @@
 
 # Designing Data-Intensive Applications
 
+<br/>
+<br/>
+<br/>
+
 ## Reliability
 
 - **Reliability:** the system continues to work correctly when things go wrong.
@@ -29,6 +33,10 @@
 - Deliberately induce faults to exercise error handling and build confidence in recovery.
 - Common fault sources: hardware, software, and human error.
 
+<br/>
+<br/>
+<br/>
+
 ## Scalability
 
 - **Scalability:** the ability to cope with increased load.
@@ -37,6 +45,9 @@
   - Read/write ratio
   - Simultaneously active users
   - Cache hit rate
+
+<br/>
+<br/>
 
 ### Latency and response time
 
@@ -53,6 +64,9 @@
 - **Percentiles** describe the slow tail. For example, p95 = 1.5 s means 95% of requests finish within 1.5 s and 5% take at least that long.
 - High-percentile response times are **tail latencies** and strongly affect user experience.
 - Optimizing extreme tails (such as p99.99, the slowest 1 in 10,000 requests) may cost more than it is worth; external events often dominate them.
+
+<br/>
+<br/>
 
 ### Performance under load
 
@@ -71,13 +85,21 @@ When a load parameter increases, ask:
 - Stateless services are relatively easy to distribute. Distributing stateful data systems adds substantial complexity.
 - Keep a database on one node until scaling cost or availability requirements justify distribution.
 
+<br/>
+<br/>
+<br/>
+
 ## Maintainability
 
 - Most software cost comes after initial development: operations, bug fixes, failure investigation, platform changes, new use cases, technical debt, and features.
 - Design for:
-  1. Operability
-  2. Simplicity
-  3. Evolvability
+
+1. Operability
+2. Simplicity
+3. Evolvability
+
+<br/>
+<br/>
 
 ### Operability
 
@@ -93,6 +115,9 @@ When a load parameter increases, ask:
   - Clear documentation and an understandable operating model.
   - Sensible defaults with room for administrators to override them.
 
+<br/>
+<br/>
+
 ### Simplicity
 
 - Reduce accidental complexity so engineers can understand the system.
@@ -100,6 +125,9 @@ When a load parameter increases, ask:
 - **Abstraction** hides implementation detail behind a reusable interface, reducing duplication and allowing improvements to benefit all users.
   - High-level languages hide machine code, registers, and system calls.
   - SQL hides storage structures, concurrency, and crash-recovery details.
+
+<br/>
+<br/>
 
 ### Evolvability
 
